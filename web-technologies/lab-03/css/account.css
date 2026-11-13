@@ -1,0 +1,109 @@
+.page-account main {
+  width: min(100% - 40px, 1040px);
+  margin: auto;
+  padding: 40px 0 60px;
+}
+
+.page-account .profile-summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 28px;
+  margin: 24px 0 32px;
+  background: white;
+  border: 1px solid var(--line);
+}
+
+.page-account .avatar {
+  display: flex;
+  flex: 0 0 88px;
+  align-items: center;
+  justify-content: center;
+  height: 88px;
+  border-radius: 50%;
+  background: #e6eee9;
+  color: var(--pine);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.page-account .profile-data {
+  flex: 1;
+  min-width: 0;
+}
+
+.page-account .profile-data h2 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.page-account .profile-data > p {
+  color: var(--muted);
+}
+
+.page-account .profile-data dl {
+  max-width: 540px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.page-account .profile-data > p:last-child {
+  margin-bottom: 0;
+}
+
+.page-account .profile-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-account .profile-menu a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-account .profile-menu a:last-child {
+  margin-left: auto;
+}
+
+.page-account main > ul {
+  max-width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+.page-account main > ul li {
+  margin: 0;
+  padding: 20px;
+  background: white;
+  border: 1px solid var(--line);
+}
+
+.page-account main > ul li + li {
+  border-top: 0;
+}
+
+.page-account main > h2 {
+  margin-top: 32px;
+  font-size: 24px;
+}
+
+@media (max-width: 600px) {
+  .page-account .profile-summary {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .page-account .avatar {
+    flex-basis: auto;
+    width: 72px;
+    height: 72px;
+  }
+
+  .page-account .profile-menu a:last-child {
+    margin-left: 0;
+  }
+}

@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/account.css">
     <meta name="description" content="Личный кабинет путешественника на сайте Турмаршрут.">
     <title>Личный кабинет — Турмаршрут</title>
   </head>
-  <body>
+  <body class="page-account">
     <header>
       <a href="index.html"><img src="img/logo.svg" alt="Турмаршрут — на главную" width="177" height="24"></a>
       <nav>
@@ -21,29 +23,39 @@
       </nav>
     </header>
     <main>
-      <h1>Личный кабинет путешественника</h1>
-      <p>В личном кабинете можно хранить понравившиеся направления, составлять планы и добавлять собственные маршруты. Ниже показан макет кабинета для пользователя, который уже вошёл на сайт.</p>
-      <p><a href="login.html">Войти в другой аккаунт</a> или <a href="register.html">зарегистрироваться</a>.</p>
-      <h2>Профиль Артёма</h2>
-      <dl>
-        <dt>Имя</dt>
-        <dd>Артём Фадеев</dd>
-        <dt>Электронная почта</dt>
-        <dd>artem@example.com</dd>
-        <dt>Город</dt>
-        <dd>Самара</dd>
-        <dt>Любимый тип поездки</dt>
-        <dd>Автомобильные маршруты</dd>
-      </dl>
-      <p><a href="profile-edit.html">Изменить данные профиля</a></p>
-      <h2>Сохранённые маршруты</h2>
+      <h1>Мой профиль</h1>
+      <section class="profile-summary">
+        <div class="avatar" aria-label="Инициалы Артёма Фадеева">АФ</div>
+        <div class="profile-data">
+          <h2>Артём Фадеев</h2>
+          <p>Самара · Автомобильные путешествия</p>
+          <dl>
+            <dt>Имя</dt>
+            <dd>Артём Фадеев</dd>
+            <dt>Электронная почта</dt>
+            <dd>artem@example.com</dd>
+            <dt>Город</dt>
+            <dd>Самара</dd>
+            <dt>Любимый тип поездки</dt>
+            <dd>Автомобильные маршруты</dd>
+          </dl>
+          <p><a href="profile-edit.html">Изменить данные профиля</a></p>
+        </div>
+      </section>
+      <nav class="profile-menu" aria-label="Разделы профиля">
+        <a href="#saved">Сохранённые маршруты · 3</a>
+        <a href="#suggestions">Мои предложения</a>
+        <a href="add-route.html">+ Добавить маршрут</a>
+      </nav>
+      <h2 id="saved">Сохранённые маршруты</h2>
       <ul>
         <li><a href="route.html">Кругобайкальская дорога и Листвянка</a> — поездка на три дня.</li>
         <li><a href="route-karelia.html">Петрозаводск, Кивач и Марциальные воды</a> — план на лето.</li>
         <li><a href="route-samara.html">Самарская Лука и Ширяево</a> — маршрут выходного дня.</li>
       </ul>
-      <h2>Мои предложения</h2>
+      <h2 id="suggestions">Мои предложения</h2>
       <p>Пока нет маршрутов, отправленных на проверку. Когда вы заполните <a href="add-route.html">форму нового маршрута</a>, здесь появится его статус.</p>
+      <p><a href="login.html">Войти в другой аккаунт</a></p>
     </main>
     <footer>
       <address>Электронная почта: <a href="mailto:info@turmarshrut.example">info@turmarshrut.example</a></address>

@@ -1,0 +1,113 @@
+.page-about main {
+  max-width: 980px;
+}
+
+.page-about main > p:first-of-type {
+  max-width: 840px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.page-about main > h2 {
+  max-width: 100%;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.page-about main > h2 + p {
+  font-size: 18px;
+}
+
+/* Путеводитель */
+.page-guide main {
+  max-width: 980px;
+}
+
+.page-guide main > p:first-of-type {
+  max-width: 830px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.page-guide main > h2 {
+  margin-bottom: 10px;
+}
+
+.page-guide main > h2::before {
+  content: "— ";
+  color: var(--ochre);
+}
+
+/* Вопросы и ответы */
+.page-faq main {
+  max-width: 980px;
+}
+
+.page-faq main > p:first-of-type {
+  font-size: 19px;
+}
+
+.page-faq main > h2 {
+  margin: 0;
+  padding: 24px 0 8px;
+  font-size: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.page-faq main > h2 + p {
+  padding-bottom: 14px;
+}
+
+/* Отзывы */
+.page-reviews main {
+  max-width: 980px;
+}
+
+.page-reviews main > p:first-of-type {
+  font-size: 19px;
+}
+
+.page-reviews article {
+  padding: 28px 0 30px;
+}
+
+.page-reviews article:first-of-type {
+  border-top: 3px solid var(--pine);
+}
+
+.page-reviews article h2 {
+  font-size: 31px;
+}
+
+.page-reviews article p:nth-of-type(2) {
+  max-width: 700px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+/* Подборки: карточки без лишнего декора */
+.page-collections main > p:first-of-type {
+  font-size: 19px;
+}
+
+.page-collections main > div {
+  max-width: 850px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.page-collections main > div h3 {
+  font-size: 25px;
+}
+
+.page-collections main > div p {
+  margin-bottom: 10px;
+}
+
+.page-collections main > div p:last-child a {
+  font-weight: 700;
+}
+
+.page-collections main > h2 {
+  margin-bottom: 20px;
+}

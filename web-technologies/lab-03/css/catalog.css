@@ -1,0 +1,134 @@
+.page-catalog main > p:first-of-type {
+  max-width: 820px;
+  font-size: 19px;
+}
+
+.page-catalog form {
+  max-width: 100%;
+  border-left: 4px solid var(--pine);
+}
+
+.page-catalog form button {
+  align-self: flex-start;
+}
+
+.page-catalog main > h2 + ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.page-catalog main > h2 + ul li {
+  margin: 0;
+}
+
+.page-catalog main > h2 + ul a {
+  display: block;
+  padding: 9px 13px;
+  color: var(--ink);
+  text-decoration: none;
+  background: #e4ebe3;
+}
+
+.page-catalog main > h2 + ul a:hover {
+  color: white;
+  background: var(--pine);
+}
+
+/* Фильтры занимают фиксированную небольшую колонку */
+.page-catalog .catalog-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.page-catalog .filter-panel {
+  flex: 0 0 210px;
+  min-width: 0;
+  padding: 18px;
+  background: white;
+  border: 1px solid var(--line);
+}
+
+.page-catalog .filter-panel h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.page-catalog .filter-panel form {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+.page-catalog .filter-panel input,
+.page-catalog .filter-panel select {
+  min-width: 0;
+  font-size: 14px;
+}
+
+.page-catalog .filter-panel button {
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+  padding: 10px 6px;
+}
+
+.page-catalog .catalog-results {
+  flex: 1;
+  min-width: 0;
+}
+
+.page-catalog .catalog-results > p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.page-catalog .results-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.page-catalog .results-heading h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+.page-catalog .results-heading p {
+  font-size: 14px;
+}
+
+.page-catalog .catalog-results .route-cards {
+  margin-top: 0;
+  gap: 16px;
+}
+
+.page-catalog .catalog-results .route-card {
+  flex: 1 1 220px;
+}
+
+.page-catalog .catalog-results .route-card img {
+  height: 180px;
+}
+
+@media (max-width: 760px) {
+  .page-catalog .catalog-layout {
+    flex-direction: column;
+  }
+
+  .page-catalog .filter-panel {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .page-catalog .catalog-results {
+    width: 100%;
+  }
+}

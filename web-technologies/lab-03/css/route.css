@@ -1,0 +1,218 @@
+body.page-route {
+  --pine: #1d5d72;
+  --ochre: #b7683e;
+}
+
+.page-route main > a:first-child {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page-route main > h1 + p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-route main > button {
+  margin: 4px 0 4px;
+}
+
+.page-route main > ol {
+  padding: 24px 28px 24px 44px;
+  background: #e6eff0;
+}
+
+.page-route main > ol li {
+  padding-left: 6px;
+}
+
+.page-route table {
+  box-shadow: var(--shadow);
+}
+
+/* Обложка, параметры и основной текст — по структуре карточки маршрута */
+.page-route main > figure {
+  max-width: none;
+  margin-top: 28px;
+}
+
+.page-route main > figure img {
+  height: min(50vw, 520px);
+}
+
+.page-route .route-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(30px, 5vw, 80px);
+  margin-top: 44px;
+}
+
+.page-route .route-copy {
+  flex: 1 1 620px;
+  min-width: 0;
+}
+
+.page-route .route-details {
+  flex: 0 0 300px;
+  order: 2;
+  padding: 24px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.page-route .route-details h2 {
+  margin: 0 0 14px;
+  font-size: 28px;
+}
+
+.page-route .route-details dl {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 14px;
+}
+
+.page-route .route-copy > h2:first-of-type {
+  margin-top: 0;
+}
+
+.page-route .route-copy ol {
+  padding: 0;
+  list-style: none;
+  counter-reset: days;
+}
+
+.page-route .route-copy ol li {
+  position: relative;
+  min-height: 62px;
+  padding: 4px 0 24px 56px;
+  counter-increment: days;
+  border-left: 1px solid var(--pine);
+}
+
+.page-route .route-copy ol li::before {
+  position: absolute;
+  top: 0;
+  left: -18px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  content: counter(days);
+  color: var(--pine);
+  font-weight: 700;
+  background: var(--canvas);
+  border: 1px solid var(--pine);
+  border-radius: 50%;
+}
+
+@media (max-width: 850px) {
+  .page-route .route-layout {
+    flex-direction: column;
+  }
+
+  .page-route .route-details {
+    order: 0;
+    width: 100%;
+  }
+
+  .page-route .route-copy {
+    width: 100%;
+  }
+}
+
+/* Маршрут Алтая: горная палитра */
+body.page-route-altai {
+  --pine: #3f5b50;
+  --ochre: #9b573d;
+}
+
+.page-route-altai main > a:first-child {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page-route-altai main > h1 + p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-route-altai main > ul {
+  padding: 24px 30px 24px 42px;
+  background: #e8ebe4;
+}
+
+/* Маршрут Карелии: холодная северная палитра */
+body.page-route-karelia {
+  --pine: #315f69;
+  --ochre: #a76e43;
+}
+
+.page-route-karelia main > a:first-child {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page-route-karelia main > h1 + p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-route-karelia main > ul {
+  padding: 24px 30px 24px 42px;
+  background: #e7eff0;
+}
+
+/* Маршрут Куршской косы: песчаная палитра */
+body.page-route-kurshskaya {
+  --pine: #45694a;
+  --ochre: #ad7836;
+}
+
+.page-route-kurshskaya main > a:first-child {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page-route-kurshskaya main > h1 + p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-route-kurshskaya main > ul {
+  padding: 24px 30px 24px 42px;
+  background: #f1e9d8;
+}
+
+/* Маршрут Самарской Луки: волжская палитра */
+body.page-route-samara {
+  --pine: #355c63;
+  --ochre: #a85f38;
+}
+
+.page-route-samara main > a:first-child {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.page-route-samara main > h1 + p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-route-samara main > ul {
+  padding: 24px 30px 24px 42px;
+  background: #e5ece9;
+}

@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
     <meta name="description" content="Готовые маршруты путешествий по России: популярные направления, поиск и советы для поездки.">
     <title>Путешествия по России — Турмаршрут</title>
   </head>
-  <body>
+  <body class="page-index">
     <header>
       <img src="img/logo.svg" alt="Турмаршрут" width="177" height="24">
       <nav>
@@ -21,17 +23,28 @@
       </nav>
     </header>
     <main>
-      <h1>Турмаршрут — путешествия по России</h1>
-      <p>Готовые маршруты на каждый день — от прогулки по городу до путешествия к Байкалу. Открывайте новые места вместе с нами!</p>
-      <img src="img/traveler.svg" alt="Иллюстрация: путешественник с рюкзаком смотрит на горы" width="188" height="269">
-      <p>Турмаршрут — сайт с маршрутами путешествий по России и понятными планами поездок. Для каждого маршрута указаны регион, длительность, протяжённость и сложность, поэтому вы заранее знаете, сколько времени займёт путешествие и как к нему подготовиться.</p>
-      <p>Чтобы выбрать поездку, <a href="catalog.html">перейдите к поиску маршрута</a>.</p>
-      <p>Если хочется выбрать идею по настроению, посмотрите <a href="collections.html">тематические подборки</a>.</p>
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow">Путешествия по России</p>
+          <h1>Маршруты, в которые хочется отправиться</h1>
+          <p class="lead">От поездки на выходные до большого путешествия: собрали понятные планы с честным километражем, сезоном и нужной подготовкой.</p>
+          <p>Турмаршрут — сайт с маршрутами путешествий по России и понятными планами поездок. Для каждого маршрута указаны регион, длительность, протяжённость и сложность, поэтому вы заранее знаете, сколько времени займёт путешествие и как к нему подготовиться.</p>
+          <form class="route-search" action="catalog.html" method="get">
+            <label for="route-search">Куда поедем?</label>
+            <div>
+              <input type="search" id="route-search" name="q" placeholder="Регион, город или название маршрута">
+              <button type="submit">Найти</button>
+            </div>
+          </form>
+          <p class="intro-links"><a href="catalog.html">Выбрать маршрут</a><a href="collections.html">Смотреть подборки</a></p>
+        </div>
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1717506638083-d0f97fa52904?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Снежные горы Алтая" width="188" height="269">
+      </section>
       <h2>Популярные маршруты</h2>
       <p>Эти маршруты путешественники чаще всего сохраняют в избранное.</p>
       <div class="route-cards">
         <div class="route-card">
-          <img src="img/baikal.svg" alt="Горы и берег озера Байкал" width="240" height="180">
+          <img src="https://cdn.greensoft.mn/uploads/site/809/photos/block/20230419111253_b8c39eb821d5ad32c9792e3117252af2.jpg" alt="Берег озера Байкал" width="240" height="180">
           <p><a href="route.html">Кругобайкальская дорога и Листвянка</a></p>
           <dl>
             <dt>Длительность</dt>
@@ -41,7 +54,7 @@
           </dl>
         </div>
         <div class="route-card">
-          <img src="img/curonian.svg" alt="Песчаные дюны и море на Куршской косе" width="240" height="180">
+          <img src="https://images.unsplash.com/photo-1665916143119-980b833323d3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Песчаные дюны Куршской косы" width="240" height="180">
           <p><a href="route-kurshskaya.html">Куршская коса пешком</a></p>
           <dl>
             <dt>Длительность</dt>

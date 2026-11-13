@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/catalog.css">
     <meta name="description" content="Каталог маршрутов по России с поиском по названию, фильтром по региону и направлениям.">
     <title>Маршруты — Турмаршрут</title>
   </head>
-  <body>
+  <body class="page-catalog">
     <header>
       <a href="index.html"><img src="img/logo.svg" alt="Турмаршрут — на главную" width="177" height="24"></a>
       <nav>
@@ -23,7 +25,10 @@
     <main>
       <h1>Маршруты</h1>
       <p>В каталоге собраны готовые маршруты путешествий по России: от прогулок по природе до поездок на несколько дней. Найдите маршрут по названию, выберите регион или откройте нужное направление.</p>
-      <form action="catalog.html" method="get">
+      <div class="catalog-layout">
+        <aside class="filter-panel">
+          <h2>Фильтры</h2>
+          <form action="catalog.html" method="get">
         <label for="search">Поиск маршрутов</label><input type="search" id="search" name="q" placeholder="Например, Байкал"><label for="region">Регион</label><select id="region" name="region">
         <option value="">Все регионы</option>
         <option value="irkutsk">Иркутская область</option>
@@ -41,14 +46,18 @@
         <option value="duration">По длительности</option>
         <option value="distance">По протяжённости</option>
         </select>
-        <button type="submit">Найти</button>
-      </form>
-      <p>Это макет каталога: поиск и фильтры пока не изменяют список маршрутов.</p>
-      <h2>Маршруты по вашему запросу</h2>
-      <p>Найдено маршрутов: 3.</p>
-      <div class="route-cards">
+            <button type="submit">Применить фильтры</button>
+          </form>
+        </aside>
+        <section class="catalog-results">
+          <p>Это макет каталога: поиск и фильтры пока не изменяют список маршрутов.</p>
+          <div class="results-heading">
+            <h2>Маршруты по вашему запросу</h2>
+            <p>Найдено маршрутов: 3.</p>
+          </div>
+          <div class="route-cards">
         <div class="route-card">
-          <img src="img/baikal.svg" alt="Горы и берег озера Байкал" width="240" height="180">
+          <img src="https://cdn.greensoft.mn/uploads/site/809/photos/block/20230419111253_b8c39eb821d5ad32c9792e3117252af2.jpg" alt="Берег озера Байкал" width="240" height="180">
           <p><a href="route.html">Кругобайкальская дорога и Листвянка</a></p>
           <dl>
             <dt>Длительность</dt>
@@ -60,7 +69,7 @@
           </dl>
         </div>
         <div class="route-card">
-          <img src="img/curonian.svg" alt="Песчаные дюны и море на Куршской косе" width="240" height="180">
+          <img src="https://images.unsplash.com/photo-1665916143119-980b833323d3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Песчаные дюны Куршской косы" width="240" height="180">
           <p><a href="route-kurshskaya.html">Куршская коса пешком</a></p>
           <dl>
             <dt>Длительность</dt>
@@ -72,7 +81,7 @@
           </dl>
         </div>
         <div class="route-card">
-          <img src="img/karelia.svg" alt="Лес и озеро в Карелии" width="240" height="180">
+          <img src="https://images.unsplash.com/photo-1660488996194-b3dc1a5bfcdc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Озеро среди лесов Карелии" width="240" height="180">
           <p><a href="route-karelia.html">Петрозаводск, Кивач и Марциальные воды</a></p>
           <dl>
             <dt>Длительность</dt>
@@ -83,6 +92,8 @@
             <dd>Карелия</dd>
           </dl>
         </div>
+          </div>
+        </section>
       </div>
       <h2>Направления</h2>
       <ul>

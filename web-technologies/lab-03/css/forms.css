@@ -1,0 +1,86 @@
+.page-add-route main > p:first-of-type {
+  font-size: 19px;
+}
+
+.page-add-route form {
+  max-width: 760px;
+  border-top: 4px solid var(--ochre);
+}
+
+.page-add-route form + h2 {
+  margin-top: 54px;
+}
+
+.page-add-route main > h2 + p {
+  max-width: 680px;
+}
+
+/* Вход */
+.page-login main {
+  max-width: 700px;
+}
+
+.page-login main > p:first-of-type {
+  color: var(--muted);
+}
+
+.page-login form {
+  max-width: 500px;
+  border-top: 4px solid var(--pine);
+}
+
+/* Регистрация */
+.page-register main {
+  max-width: 760px;
+}
+
+.page-register main > p:first-of-type {
+  font-size: 18px;
+}
+
+.page-register form {
+  max-width: 620px;
+  border-top: 4px solid var(--ochre);
+}
+
+/* Настройки профиля */
+.page-profile-edit main {
+  max-width: 760px;
+}
+
+.page-profile-edit form {
+  max-width: 620px;
+  border-top: 4px solid var(--pine);
+}
+
+/* Чек-лист */
+.page-checklist form {
+  max-width: 800px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.page-checklist form h2 {
+  width: 100%;
+  margin: 34px 0 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-checklist form label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 12px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #dfe3dc;
+}
+
+.page-checklist form input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 18px;
+  min-height: 18px;
+}

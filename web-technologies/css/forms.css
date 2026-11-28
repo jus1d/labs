@@ -69,18 +69,63 @@
   border-bottom: 1px solid var(--line);
 }
 
-.page-checklist form label {
+.page-checklist .checklist-item {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 0;
-  padding: 12px 0;
-  font-weight: 600;
   border-bottom: 1px solid #dfe3dc;
 }
 
-.page-checklist form input[type="checkbox"] {
+.page-checklist .checklist-item label {
+  flex: 1;
+  margin: 0;
+  padding: 12px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.page-checklist .checklist-item input {
   flex: 0 0 auto;
   width: 18px;
   min-height: 18px;
+  margin: 0;
+}
+
+.page-add-route .field-hint,
+.page-add-route .field-error {
+  display: block;
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+.page-add-route .field-hint {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.page-add-route .field-error,
+.page-add-route .form-status {
+  block-size: 3lh;
+  margin: 0;
+  overflow: auto;
+}
+
+.page-add-route .field-error {
+  color: #a12222;
+}
+
+.page-add-route [aria-invalid="true"] {
+  border-color: #a12222;
+  outline: 1px solid #a12222;
+}
+
+.page-add-route [aria-invalid="false"] {
+  border-color: #267148;
+  outline: 1px solid #267148;
+}
+
+#checklist-progress {
+  width: 100%;
+  accent-color: var(--pine);
 }

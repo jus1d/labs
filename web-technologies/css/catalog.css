@@ -132,3 +132,7 @@
     width: 100%;
   }
 }
+
+.page-catalog .route-card[hidden] {
+  display: none;
+}

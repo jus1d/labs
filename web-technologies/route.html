@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="css/route.css">
     <meta name="description" content="Трёхдневный маршрут по южному берегу Байкала: план поездки, параметры и бюджет.">
     <title>Кругобайкальская дорога и Листвянка — Турмаршрут</title>
+    <script src="js/favorites.js" defer></script>
+    <script src="js/budget.js" defer></script>
   </head>
   <body class="page-route">
     <header>
@@ -26,7 +28,8 @@
       <a href="catalog.html">← Назад к маршрутам</a>
       <h1>Кругобайкальская дорога и Листвянка</h1>
       <p>Автор маршрута: Артём Ф. Опубликовано <time datetime="2026-10-07">7 октября 2026</time>.</p>
-      <button type="button">Добавить в избранное</button>
+      <button type="button" data-favorite-route="route.html" hidden>В избранное</button>
+      <p id="favorite-status" role="status"></p>
       <figure>
         <img src="https://cdn.greensoft.mn/uploads/site/809/photos/block/20230419111253_b8c39eb821d5ad32c9792e3117252af2.jpg" alt="Берег озера Байкал" width="480" height="360">
         <figcaption>Путешествие по южному берегу Байкала и Кругобайкальской железной дороге.</figcaption>
@@ -65,41 +68,48 @@
         <li>Большое Голоустное — Иркутск, 130 км. Прогуляйтесь у Голоустного и вернитесь в город до темноты: на дороге нет освещения.</li>
       </ol>
       <h2>Бюджет поездки</h2>
+      <form id="budget-calculator">
+        <label for="traveler-count">Количество путешественников</label>
+        <input id="traveler-count" name="travelers" type="number" min="1" max="30" step="1" value="2" aria-describedby="budget-hint" required>
+        <small id="budget-hint">От 1 до 30. Смета рассчитана по расходам на одного человека.</small>
+        <button type="submit">Рассчитать бюджет</button>
+        <p id="budget-status" role="status"></p>
+      </form>
       <table>
         <thead>
           <tr>
             <th scope="col">Статья расходов</th>
             <th scope="col">На человека</th>
-            <th scope="col">На двоих</th>
+            <th scope="col" id="budget-group">На группу (2)</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">Топливо и паром</th>
-            <td>3 400 руб.</td>
-            <td>6 800 руб.</td>
+            <td><data value="3400">3 400 руб.</data></td>
+            <td class="budget-group-cost">6 800 руб.</td>
           </tr>
           <tr>
             <th scope="row">Жильё, две ночи</th>
-            <td>8 000 руб.</td>
-            <td>16 000 руб.</td>
+            <td><data value="8000">8 000 руб.</data></td>
+            <td class="budget-group-cost">16 000 руб.</td>
           </tr>
           <tr>
             <th scope="row">Питание</th>
-            <td>4 500 руб.</td>
-            <td>9 000 руб.</td>
+            <td><data value="4500">4 500 руб.</data></td>
+            <td class="budget-group-cost">9 000 руб.</td>
           </tr>
           <tr>
             <th scope="row">Музей и канатная дорога</th>
-            <td>2 500 руб.</td>
-            <td>5 000 руб.</td>
+            <td><data value="2500">2 500 руб.</data></td>
+            <td class="budget-group-cost">5 000 руб.</td>
           </tr>
         </tbody>
         <tfoot>
           <tr>
             <th scope="row">Итого</th>
             <td>18 400 руб.</td>
-            <td>36 800 руб.</td>
+            <td id="budget-total">36 800 руб.</td>
           </tr>
         </tfoot>
       </table>

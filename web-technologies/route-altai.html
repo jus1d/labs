@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/route.css">
     <meta name="description" content="Пятидневный автомобильный маршрут по Чуйскому тракту на Алтае.">
     <title>Чуйский тракт и долина Чулышмана — Турмаршрут</title>
+    <script src="js/favorites.js" defer></script>
   </head>
   <body class="page-route-altai">
     <header>
@@ -30,6 +31,8 @@
         <figcaption>Горные пейзажи Алтая.</figcaption>
       </figure>
       <p>Автор маршрута: команда Турмаршрута. Опубликовано <time datetime="2026-10-18">18 октября 2026</time>.</p>
+      <button type="button" data-favorite-route="route-altai.html" hidden>В избранное</button>
+      <p id="favorite-status" role="status"></p>
       <dl>
         <dt>Длительность</dt>
         <dd>5 дней</dd>

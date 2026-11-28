@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <meta name="description" content="Форма предложения нового маршрута для каталога Турмаршрут.">
+    <title>Добавить маршрут — Турмаршрут</title>
+    <script src="js/route-form.js" defer></script>
+  </head>
+  <body class="page-add-route content-page">
+    <header>
+      <a href="index.html"><img src="img/logo.svg" alt="Турмаршрут — на главную" width="177" height="24"></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Маршруты</a></li>
+          <li><a href="guide.html">Гид путешественника</a></li>
+          <li><a href="add-route.html" aria-current="page">Добавить маршрут</a></li>
+          <li><a href="account.html">Личный кабинет</a></li>
+          <li><a href="about.html">О проекте</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Предложить новый маршрут</h1>
+      <p>Заполните форму, чтобы предложить маршрут для будущего каталога. Поля со звёздочкой обязательны. Данные проверяются в браузере.</p>
+      <form id="route-form" action="add-route.html" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Основные сведения</legend>
+          <p><label for="route-name">Название маршрута *</label><input id="route-name" aria-describedby="route-name-hint route-name-error" name="route-name" type="text" required minlength="5" maxlength="100">
+            <span class="field-hint" id="route-name-hint">От 5 до 100 символов.</span>
+            <span class="field-error" id="route-name-error"></span>
+          </p>
+          <p><label for="region">Регион *</label><select id="region" aria-describedby="region-hint region-error" name="region" required>
+          <option value="">Выберите регион</option>
+          <option value="altai">Республика Алтай</option>
+          <option value="karelia">Республика Карелия</option>
+          <option value="kaliningrad">Калининградская область</option>
+          <option value="samara">Самарская область</option>
+          <option value="other">Другой регион</option>
+          </select>
+            <span class="field-hint" id="region-hint">Выберите один регион.</span>
+            <span class="field-error" id="region-error"></span>
+          </p>
+          <p><label for="duration">Длительность в днях *</label><input id="duration" aria-describedby="duration-hint duration-error" name="duration" type="number" min="1" max="30" required>
+            <span class="field-hint" id="duration-hint">Целое число от 1 до 30.</span>
+            <span class="field-error" id="duration-error"></span>
+          </p>
+          <p><label for="route-type">Тип маршрута *</label><select id="route-type" aria-describedby="route-type-hint route-type-error" name="route-type" required>
+          <option value="">Выберите тип</option>
+          <option value="walking">Пеший</option>
+          <option value="car">Автомобильный</option>
+          <option value="mixed">Смешанный</option>
+          </select>
+            <span class="field-hint" id="route-type-hint">Выберите один тип передвижения.</span>
+            <span class="field-error" id="route-type-error"></span>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Описание, фото и контакты</legend>
+          <p><label for="description">Краткое описание *</label><textarea id="description" aria-describedby="description-hint description-error" name="description" rows="8" cols="60" required minlength="100"></textarea>
+            <span class="field-hint" id="description-hint">От 100 символов. Опишите путь, остановки и подготовку.</span>
+            <span class="field-error" id="description-error"></span>
+          </p>
+          <p>
+            <label for="route-photo">Фотография маршрута *</label>
+            <input id="route-photo" aria-describedby="photo-hint route-photo-error" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+            <span class="field-hint" id="photo-hint">JPG, PNG или WebP, не больше 5 МБ.</span>
+            <span class="field-error" id="route-photo-error" aria-live="polite"></span>
+          </p>
+          <p><label for="author-name">Ваше имя *</label><input id="author-name" aria-describedby="author-name-hint author-name-error" name="author-name" type="text" required autocomplete="name" pattern="\s*[\p{L}\p{M}]+(?:[ '\-’][\p{L}\p{M}]+)*\s*">
+            <span class="field-hint" id="author-name-hint">Буквы, пробелы, дефис или апостроф.</span>
+            <span class="field-error" id="author-name-error"></span>
+          </p>
+          <p><label for="email">Электронная почта *</label><input id="email" aria-describedby="email-hint email-error" name="email" type="email" required autocomplete="email">
+            <span class="field-hint" id="email-hint">Например, name@example.com.</span>
+            <span class="field-error" id="email-error"></span>
+          </p>
+          <p><input id="agreement" aria-describedby="agreement-hint agreement-error" name="agreement" type="checkbox" required><label for="agreement">Я согласен на обработку предложения для публикации в каталоге *</label>
+            <span class="field-hint" id="agreement-hint">Поставьте отметку, если согласны.</span>
+            <span class="field-error" id="agreement-error"></span>
+          </p>
+        </fieldset>
+        <button type="submit">Проверить маршрут</button>
+        <p id="route-form-status" class="form-status" role="status"></p>
+      </form>
+      <h2>Что поможет описать маршрут</h2>
+      <p>Укажите реальную длительность поездки, тип передвижения и сезон. Полезно написать, где начинается маршрут, какие остановки обязательны и какие ограничения стоит учесть. Не публикуйте в описании личные данные других людей.</p>
+      <h2>Что будет после проверки</h2>
+      <p>Форма покажет результат проверки. Предложения в этой версии сайта не сохраняются.</p>
+    </main>
+    <footer>
+      <address>Электронная почта: <a href="mailto:info@turmarshrut.example">info@turmarshrut.example</a></address>
+      <p>Турмаршрут</p>
+    </footer>
+  </body>
+</html>

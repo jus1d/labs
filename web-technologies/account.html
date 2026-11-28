@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/account.css">
     <meta name="description" content="Личный кабинет путешественника на сайте Турмаршрут.">
     <title>Личный кабинет — Турмаршрут</title>
+    <script src="js/favorites.js" defer></script>
   </head>
   <body class="page-account">
     <header>
@@ -43,15 +44,18 @@
         </div>
       </section>
       <nav class="profile-menu" aria-label="Разделы профиля">
-        <a href="#saved">Сохранённые маршруты · 3</a>
+        <a href="#saved">Сохранённые маршруты</a>
         <a href="#suggestions">Мои предложения</a>
         <a href="add-route.html">+ Добавить маршрут</a>
       </nav>
       <h2 id="saved">Сохранённые маршруты</h2>
-      <ul>
-        <li><a href="route.html">Кругобайкальская дорога и Листвянка</a> — поездка на три дня.</li>
-        <li><a href="route-karelia.html">Петрозаводск, Кивач и Марциальные воды</a> — план на лето.</li>
-        <li><a href="route-samara.html">Самарская Лука и Ширяево</a> — маршрут выходного дня.</li>
+      <p id="favorite-status" role="status">Здесь появятся маршруты, добавленные в избранное.</p>
+      <ul id="favorite-routes" hidden>
+        <li hidden><a href="route.html">Кругобайкальская дорога и Листвянка</a></li>
+        <li hidden><a href="route-karelia.html">Петрозаводск, Кивач и Марциальные воды</a></li>
+        <li hidden><a href="route-kurshskaya.html">Куршская коса пешком</a></li>
+        <li hidden><a href="route-altai.html">Чуйский тракт и долина Чулышмана</a></li>
+        <li hidden><a href="route-samara.html">Самарская Лука и Ширяево</a></li>
       </ul>
       <h2 id="suggestions">Мои предложения</h2>
       <p>Пока нет маршрутов, отправленных на проверку. Когда вы заполните <a href="add-route.html">форму нового маршрута</a>, здесь появится его статус.</p>

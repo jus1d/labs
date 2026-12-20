@@ -1,4 +1,4 @@
-import { DEFAULT_MODEL, isQuizAttempt } from "./settings.js";
+import { DEFAULT_MODEL, DEFAULT_MOODLE_SITE, isQuizAttempt } from "./settings.js";
 
 const form = document.querySelector("#settings");
 const keyInput = document.querySelector("#key");
@@ -26,6 +26,11 @@ async function initialize() {
   }
 
   const host = `${url.protocol}//${url.hostname}`;
+  if (host === DEFAULT_MOODLE_SITE) {
+    connect.textContent = `${url.hostname} подключён автоматически`;
+    return;
+  }
+
   const id = `moodle-${encodeURIComponent(host)}`;
   const origins = [`${host}/*`];
   const registration = {
@@ -103,6 +108,12 @@ hideNotes.addEventListener("change", async () => {
     status.textContent = "Не удалось изменить видимость заметок.";
   } finally {
     hideNotes.disabled = false;
+  }
+});
+
+chrome.storage.onChanged.addListener((changes, area) => {
+  if (area === "local" && changes.hideNotes) {
+    hideNotes.checked = changes.hideNotes.newValue === true;
   }
 });
 

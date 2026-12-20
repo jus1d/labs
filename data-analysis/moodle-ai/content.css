@@ -3,7 +3,8 @@
   font-size: .9em;
 }
 
-.moodle-gemini[hidden] {
+.moodle-gemini[hidden],
+.moodle-gemini-quick-note[hidden] {
   display: none;
 }
 
@@ -19,6 +20,56 @@
   overflow-wrap: anywhere;
 }
 
-.moodle-gemini button {
+.moodle-gemini-error {
+  color: #a51d20;
+  color: light-dark(#a51d20, #ff9a94);
+}
+
+.moodle-gemini-result > button {
   margin-block-start: .5rem;
+}
+
+.moodle-gemini-suggested-choice::after {
+  content: "";
+  display: inline-block;
+  flex: none;
+  align-self: center;
+  vertical-align: middle;
+  margin-inline-start: .4em;
+  inline-size: 4px;
+  block-size: 4px;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: .55;
+}
+
+.moodle-gemini-quick-note {
+  margin-block-start: .35rem;
+  font-size: .9em;
+}
+
+.moodle-gemini-quick-note > summary {
+  display: list-item;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.moodle-gemini-quick-note > div {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.moodle-gemini-toggle {
+  position: fixed;
+  inset-inline-start: .75rem;
+  inset-block-end: .75rem;
+  z-index: 20;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background-color: Canvas;
+  color: CanvasText;
+  cursor: pointer;
 }

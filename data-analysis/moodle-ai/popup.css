@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+body {
+  width: 300px;
+  margin: 16px;
+}
+
+h1 {
+  font-size: 19px;
+  margin: 0 0 14px;
+}
+
+form {
+  display: grid;
+  gap: 6px;
+}
+
+input, button {
+  font: inherit;
+  padding: 6px 8px;
+}
+
+form button {
+  margin-top: 6px;
+}
+
+section {
+  margin-top: 14px;
+  border-top: 1px solid GrayText;
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+#status:empty {
+  display: none;
+}

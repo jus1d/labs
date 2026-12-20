@@ -1,0 +1,24 @@
+.moodle-gemini {
+  margin-block-start: .75rem;
+  font-size: .9em;
+}
+
+.moodle-gemini[hidden] {
+  display: none;
+}
+
+.moodle-gemini > summary {
+  display: list-item;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.moodle-gemini-status {
+  margin-block-start: .35rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.moodle-gemini button {
+  margin-block-start: .5rem;
+}
